@@ -1,0 +1,20 @@
+# Maven
+target/
+
+# Java
+*.class
+*.log
+
+# OS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Build/output folders (if any)
+out/
+
+# SQLite db (generated at runtime)
+lotto.db
